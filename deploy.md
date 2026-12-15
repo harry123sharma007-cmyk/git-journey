@@ -1,3 +1,2 @@
-# Deploy notes
+Rollback plan: keep the previous tag ready 
 
-Deploy window: to be decided
