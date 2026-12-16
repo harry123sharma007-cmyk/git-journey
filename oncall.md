@@ -1,2 +1,3 @@
-Primary oncall rotates every monday
-new linbe
+# Oncall notes
+
+Primary oncall rotates every Monday
